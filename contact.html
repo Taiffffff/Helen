@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | HELEN COSMETICS</title>
+  <meta name="description" content="Contact HELEN COSMETICS by form or on Instagram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Jost:wght@400;500;600&amp;family=Tajawal:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="logo.png" alt="HELEN COSMETICS logo" data-i18n-alt="logo.alt" width="150" height="60"></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="index.html#products" data-i18n="nav.best">Best Sellers</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="lang-btn" id="lang-toggle" type="button" data-i18n="lang.btn" data-i18n-aria="lang.aria" aria-label="Switch language to Arabic">العربية</button>
+        <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menu.aria" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-i18n="contact.h1">Contact us</h1>
+        <p data-i18n="contact.lead">Have a question about a product, a shade or an order? Send us a message or reach us on Instagram.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="field">
+          <label for="name" data-i18n="form.name">Full name</label>
+          <input id="name" name="name" type="text" required aria-describedby="name-err" autocomplete="name">
+          <p class="error-msg" id="name-err" data-err="err.name" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="email" data-i18n="form.email">Email address</label>
+          <input id="email" name="email" type="email" required aria-describedby="email-err" autocomplete="email">
+          <p class="error-msg" id="email-err" data-err="err.email" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="subject" data-i18n="form.subject">Subject</label>
+          <input id="subject" name="subject" type="text" required aria-describedby="subject-err">
+          <p class="error-msg" id="subject-err" data-err="err.subject" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="message" data-i18n="form.message">Message</label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-err"></textarea>
+          <p class="error-msg" id="message-err" data-err="err.message" role="alert"></p>
+        </div>
+          <button class="btn" type="submit" data-i18n="form.submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" hidden></p>
+        </form>
+
+        <div class="contact-info">
+          <div class="info-card reveal">
+            <h2 data-i18n="info.insta.h">Instagram</h2>
+            <p><span data-i18n="info.insta.p">Message us on Instagram:</span> <a class="insta-link ltr-text" href="https://www.instagram.com/helen_no.1/" target="_blank" rel="noopener">@helen_no.1</a></p>
+          </div>
+          <div class="info-card reveal">
+            <h2 data-i18n="info.addr.h">Address</h2>
+            <p data-i18n="info.addr.p">Babylon, Hilla, Al-Jamia Street, Toot Frees branch</p>
+          </div>
+          <div class="info-card reveal">
+            <h2 data-i18n="info.phone.h">Phone</h2>
+            <p><a class="ltr-text" href="tel:07704771535">07704771535</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="logo-light.png" alt="HELEN COSMETICS logo" data-i18n-alt="logo.alt" width="160" height="64">
+          <p data-i18n="f.tag">Makeup and fragrance, chosen with care.</p>
+        </div>
+        <div>
+          <h2 data-i18n="f.links">Explore</h2>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="index.html#products" data-i18n="nav.best">Best Sellers</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="f.contact">Contact</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/helen_no.1/" target="_blank" rel="noopener" data-i18n="f.insta">Instagram: @helen_no.1</a></li>
+            <li data-i18n="f.addr">Address: Babylon, Hilla, Al-Jamia Street, Toot Frees branch</li>
+            <li><span data-i18n="f.phone">Phone:</span> <a class="ltr-text" href="tel:07704771535">07704771535</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright" data-i18n="f.rights">© 2026 HELEN COSMETICS. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

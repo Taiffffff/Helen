@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HELEN COSMETICS | Beauty, Makeup and Fragrance</title>
+  <meta name="description" content="HELEN COSMETICS: a cosmetics store with makeup and fragrance best sellers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Jost:wght@400;500;600&amp;family=Tajawal:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="logo.png" alt="HELEN COSMETICS logo" data-i18n-alt="logo.alt" width="150" height="60"></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="index.html#products" data-i18n="nav.best">Best Sellers</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="lang-btn" id="lang-toggle" type="button" data-i18n="lang.btn" data-i18n-aria="lang.aria" aria-label="Switch language to Arabic">العربية</button>
+        <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menu.aria" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 id="hero-title" data-i18n="hero.h1">Beauty that feels like you</h1>
+          <p data-i18n="hero.p">HELEN COSMETICS brings together makeup and fragrance picks chosen for soft colour, easy wear and everyday confidence.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#products" data-i18n="hero.cta">Shop now</a>
+            <a class="btn btn-outline" href="about.html" data-i18n="hero.cta2">About us</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="arch"><img src="perfume.jpg" alt="Pink fluted perfume bottle with a golden cap beside its pink box" data-i18n-alt="hero.alt1" width="900" height="1000"></div>
+          <div class="arch-small"><img src="revolution-palette.jpg" alt="Revolution makeup palette with fifteen warm shades" data-i18n-alt="hero.alt2" width="900" height="1000"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container intro-grid reveal">
+        <h2 id="intro-title" data-i18n="intro.h2">Welcome to HELEN COSMETICS</h2>
+        <div>
+          <p data-i18n="intro.p1">We are a cosmetics store that shares beauty finds on Instagram and here on our website. Every product is picked for its colour, finish and how easy it is to wear.</p>
+          <p data-i18n="intro.p2">Browse our best sellers below, then message us on Instagram to ask about shades, availability and ordering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="products" aria-labelledby="best-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <h2 id="best-title" data-i18n="best.h2">Best sellers</h2>
+          <p data-i18n="best.p">Four favourites from our collection, from a soft pink fragrance to warm makeup shades.</p>
+        </div>
+        <div class="product-grid">
+        <article class="product-card reveal">
+          <div class="product-media"><img src="perfume.jpg" alt="Pink Perfume bottle with a golden cap beside its pink gift box" data-i18n-alt="p1.alt" width="900" height="1000" loading="lazy"></div>
+          <div class="product-body">
+            <h3 data-i18n="p1.name">Pink Perfume</h3>
+            <p data-i18n="p1.desc">A soft pink fragrance in a fluted bottle with a golden cap, packed in a matching pink box.</p>
+            <button class="btn btn-outline" type="button" data-product="p1" data-i18n="btn.details">View details</button>
+          </div>
+        </article>
+        <article class="product-card reveal">
+          <div class="product-media"><img src="lipstick.jpg" alt="Long Stay Liquid Matte Lipstick in shade 01 with a black cap" data-i18n-alt="p2.alt" width="900" height="1000" loading="lazy"></div>
+          <div class="product-body">
+            <h3 data-i18n="p2.name">Long Stay Liquid Matte Lipstick</h3>
+            <p data-i18n="p2.desc">Shade 01. A liquid lipstick with a smooth matte finish in a soft rosy nude.</p>
+            <button class="btn btn-outline" type="button" data-product="p2" data-i18n="btn.details">View details</button>
+          </div>
+        </article>
+        <article class="product-card reveal">
+          <div class="product-media"><img src="revolution-palette.jpg" alt="Revolution makeup palette with fifteen warm red and brown shades" data-i18n-alt="p3.alt" width="900" height="1000" loading="lazy"></div>
+          <div class="product-body">
+            <h3 data-i18n="p3.name">Revolution Makeup Palette</h3>
+            <p data-i18n="p3.desc">Fifteen shades in warm reds, corals and rosy browns, with both matte and shimmer finishes.</p>
+            <button class="btn btn-outline" type="button" data-product="p3" data-i18n="btn.details">View details</button>
+          </div>
+        </article>
+        <article class="product-card reveal">
+          <div class="product-media"><img src="balm-desert.jpg" alt="Balm Desert blush and bronzer compact, open to show the mirror and powder" data-i18n-alt="p4.alt" width="900" height="1000" loading="lazy"></div>
+          <div class="product-body">
+            <h3 data-i18n="p4.name">Balm Desert Blush &amp; Bronzer</h3>
+            <p data-i18n="p4.desc">A sandy-brown blush and bronzer in a compact with a mirror, for a warm, natural-looking glow.</p>
+            <button class="btn btn-outline" type="button" data-product="p4" data-i18n="btn.details">View details</button>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hl-title">
+      <div class="container">
+        <div class="section-head center reveal"><h2 id="hl-title" data-i18n="hl.h2">The HELEN shopping experience</h2></div>
+        <div class="highlights">
+          <div class="highlight reveal"><h3 data-i18n="hl.1.h">Chosen with care</h3><p data-i18n="hl.1.p">A focused selection of makeup and fragrance, so you spend less time scrolling and more time finding what suits you.</p></div>
+          <div class="highlight reveal"><h3 data-i18n="hl.2.h">Easy to browse</h3><p data-i18n="hl.2.p">Clear product photos and short descriptions help you compare shades and styles at a glance.</p></div>
+          <div class="highlight reveal"><h3 data-i18n="hl.3.h">Talk to us</h3><p data-i18n="hl.3.p">Message HELEN on Instagram with any question about products, shades or ordering.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-name">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Close" data-i18n-aria="modal.close">&times;</button>
+    <div class="dialog-grid">
+      <img id="dialog-img" src="perfume.jpg" alt="" width="900" height="1000"
+           data-src-p1="perfume.jpg" data-src-p2="lipstick.jpg" data-src-p3="revolution-palette.jpg" data-src-p4="balm-desert.jpg">
+      <div class="dialog-text">
+        <h2 id="dialog-name"></h2>
+        <p id="dialog-desc"></p>
+        <p class="dialog-price" data-i18n="modal.price">Price: to be added by the store</p>
+        <a class="btn" href="https://www.instagram.com/helen_no.1/" target="_blank" rel="noopener" data-i18n="modal.ask">Ask about this product on Instagram</a>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="logo-light.png" alt="HELEN COSMETICS logo" data-i18n-alt="logo.alt" width="160" height="64">
+          <p data-i18n="f.tag">Makeup and fragrance, chosen with care.</p>
+        </div>
+        <div>
+          <h2 data-i18n="f.links">Explore</h2>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="index.html#products" data-i18n="nav.best">Best Sellers</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="f.contact">Contact</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/helen_no.1/" target="_blank" rel="noopener" data-i18n="f.insta">Instagram: @helen_no.1</a></li>
+            <li data-i18n="f.addr">Address: Babylon, Hilla, Al-Jamia Street, Toot Frees branch</li>
+            <li><span data-i18n="f.phone">Phone:</span> <a class="ltr-text" href="tel:07704771535">07704771535</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright" data-i18n="f.rights">© 2026 HELEN COSMETICS. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
